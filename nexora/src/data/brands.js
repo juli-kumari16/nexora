@@ -1,0 +1,58 @@
+export const BRANDS = [
+  {
+    id: 'apple',
+    name: 'Apple',
+    tagline: 'Silicon, iPhone & Ecosystem',
+    established: 'Authorized Partner',
+    monogram: 'A',
+  },
+  {
+    id: 'samsung',
+    name: 'Samsung',
+    tagline: 'Galaxy AI & AMOLED Tech',
+    established: 'Official Store',
+    monogram: 'S',
+  },
+  {
+    id: 'sony',
+    name: 'Sony',
+    tagline: 'Industry-Leading ANC & PlayStation',
+    established: 'Audio & Gaming',
+    monogram: 'SO',
+  },
+  {
+    id: 'dell',
+    name: 'Dell',
+    tagline: 'XPS Precision Ultrabooks',
+    established: 'Pro Computing',
+    monogram: 'D',
+  },
+  {
+    id: 'hp',
+    name: 'HP',
+    tagline: 'Spectre & Envy Performance',
+    established: 'Creator Series',
+    monogram: 'HP',
+  },
+  {
+    id: 'lenovo',
+    name: 'Lenovo',
+    tagline: 'ThinkPad & Yoga Craftsmanship',
+    established: 'Enterprise & Flex',
+    monogram: 'L',
+  },
+  {
+    id: 'asus',
+    name: 'ASUS',
+    tagline: 'Zenbook OLED & ROG Gaming',
+    established: 'Creator & Esports',
+    monogram: 'AS',
+  },
+  {
+    id: 'jbl',
+    name: 'JBL',
+    tagline: 'Signature Bass & Portable Sound',
+    established: 'Pro Acoustics',
+    monogram: 'JBL',
+  },
+]
