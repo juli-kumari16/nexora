@@ -188,7 +188,7 @@ export default function AdminBanners() {
                 context="banners"
                 placeholder="Upload slide image or paste URL"
               />
-              <p> This is testing</p>
+             
             </div>
             <input
               type="text"
